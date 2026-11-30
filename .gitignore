@@ -1,0 +1,4 @@
+build/
+pc/classes/
+*.jar
+*.jks
